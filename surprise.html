@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Surprise Envelope</title>
+    <style>
+        body {  
+            background-image: url("https://c4.wallpaperflare.com/wallpaper/567/737/214/purple-flowers-background-widescreen-wallpaper-preview.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Container for the envelope and text */
+        .envelope-wrapper {
+            position: relative;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        .envelope-wrapper:hover {
+            transform: scale(1.1); /* Makes it pop when hovered */
+        }
+
+        .envelope-wrapper img {
+            display: block;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+        }
+
+        /* Styling the OPEN text to sit on the envelope */
+        figcaption {
+            position: absolute;
+            top: 60%; /* Adjusted to sit near the envelope flap */
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.8);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: #d63384;
+            letter-spacing: 2px;
+            pointer-events: none; /* Allows clicks to pass through to the link */
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="envelope-wrapper">
+        <a href="message.html">
+            <img src="https://www.clipartmax.com/png/full/114-1145922_red-envelope-paper-background-transparent-envelope.png" 
+                 alt="Red Envelope" 
+                 width="300">
+            <figcaption>OPEN</figcaption>
+        </a>
+    </div>
+
+</body>
+</html>

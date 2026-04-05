@@ -1,0 +1,87 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <style>
+        /* Apply background to body only, not everything (*) */
+        body {  
+            background-image: url("https://img.freepik.com/premium-photo/flower-composition-pink-flowers-delicate-bouquet-pink-flowers-pink-pastel-background_553022-1207.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Remove backgrounds from divs so the main background shows through */
+        div, h1, p {
+            background: transparent;
+        }
+
+        .section1 h1 {
+            color: rgb(0, 0, 6);
+            text-shadow: 2px 2px gold;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .section2 {
+            display: flex;
+            flex-direction: column; /* Stacked text and button */
+            align-items: center;
+            gap: 15px;
+            color: black;
+        }
+
+        .section2 p {
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .button {
+            border: 1px solid rgb(12, 12, 12);
+            background-color: rgba(255, 255, 255, 0.3); /* Slight white tint for visibility */
+            border-radius: 5px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .button:hover {
+            background-color: rgba(255, 255, 255, 0.6);
+            transform: scale(1.05);
+        }
+
+        .button a {
+            display: block; /* Makes the whole button clickable */
+            padding: 10px 20px;
+            text-decoration: none;
+            color: black;
+            font-weight: 500;
+            font-size: large;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section1">
+        <h1>HAPPY 19TH BIRTHDAY DEAR</h1>
+    </div>
+
+    <div class="section2">
+        <p>WANNA HAVE SOME SURPRISE?</p>
+        <div class="button">
+            <a href="surprise.html">come here</a>
+        </div>
+    </div>
+
+</body>
+</html>
